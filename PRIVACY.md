@@ -2,13 +2,13 @@
 
 - 운영자: 팀 블렌딩
 - 개인정보 및 앱 지원 문의: bLending.dev@gmail.com
-- 시행일: 2026년 12월 30일
+- 시행일: 2026년 12월 31일
 - 적용 대상: 갓잠 iOS 앱
 
 ## 처리하는 정보와 목적
-갓잠은 수면 기록과 스마트 알람을 제공하기 위해 사용자가 시작한 측정 중 마이크 소리와 기기 움직임을 기기 안에서 분석합니다. 수면 시간, 추정 수면 단계, 소리 이벤트, 통계 등의 기록은 기기에 저장됩니다. 밤 전체 녹음은 저장하지 않습니다. 추정치는 진단이 아닙니다.
+갓잠은 수면 기록과 스마트 알람을 제공하기 위해 사용자가 시작한 측정 중 마이크 소리와 기기 움직임을 기기 안에서 분석합니다. 수면 시간, 추정 수면 단계, 소리 이벤트, 통계 등의 기록은 기기에 저장됩니다. 밤 전체 녹음은 저장하지 않습니다. 화면이 잠긴 동안 난 소리는 일부를 기기 메모리에 잠시 두었다가, 측정을 끝낸 뒤 기기 안에서 분석하고 지웁니다. 추정치는 진단이 아닙니다.
 
-코골이가 감지되면 약 20초의 짧은 소리 클립을 하룻밤에 최대 24개까지 기기에 저장할 수 있습니다. 클립에는 말소리 등 주변 사람의 소리도 포함될 수 있습니다. 설정에서 클립 저장을 끌 수 있습니다.
+코골이가 감지되면 약 20초의 짧은 소리 클립을 하룻밤에 최대 24개까지 기기에 저장할 수 있습니다. 클립은 사용자가 삭제할 때까지 보관됩니다. 설정에서 '일주일치만 저장'을 켜면 최근 7일치만 보관하고, 그보다 오래된 클립은 앱을 열거나 측정을 끝낼 때 자동으로 삭제합니다. 클립에는 말소리 등 주변 사람의 소리도 포함될 수 있습니다. 설정에서 클립 저장을 끌 수 있습니다.
 
 내 코골이와 다른 사람의 코골이를 구분하기 위해 코골이의 음색을 숫자로 바꾼 값과 사용자가 알려 준 답을 수면 기록과 함께 기기에 저장합니다. 이 숫자 값은 소리로 되돌릴 수 없으며, 클립 저장을 꺼도 저장됩니다.
 
@@ -22,7 +22,7 @@
 Apple 지도와 건강 서비스의 처리에는 Apple의 방침이 적용됩니다. 기기 또는 iCloud 백업 설정에 따라 수면 기록 등 일부 앱 데이터가 백업에 포함될 수 있습니다. 코골이 클립은 백업에서 제외하도록 설정되어 있습니다.
 
 ## 보관과 삭제
-수면 기록은 사용자가 삭제할 때까지 기기에 보관됩니다. 기록을 삭제하면 관련 코골이 클립과 음색 값도 함께 삭제됩니다. 설정에서 저장된 녹음만 모두 삭제할 수도 있습니다. 앱을 제거하면 기기의 앱 데이터가 삭제되며, 별도 백업의 보관·삭제는 해당 백업 설정에서 관리합니다. Apple 건강에 저장된 원본 데이터는 앱의 기록 삭제로 삭제되지 않습니다.
+수면 기록은 사용자가 삭제할 때까지 기기에 보관됩니다. '일주일치만 저장'을 켜면 7일이 지난 코골이 클립은 자동으로 삭제되며, 이때도 음색 값과 사용자가 알려 준 답은 수면 기록과 함께 남습니다. 기록을 삭제하면 관련 코골이 클립과 음색 값도 함께 삭제됩니다. 설정에서 저장된 녹음만 모두 삭제할 수도 있습니다. 앱을 제거하면 기기의 앱 데이터가 삭제되며, 별도 백업의 보관·삭제는 해당 백업 설정에서 관리합니다. Apple 건강에 저장된 원본 데이터는 앱의 기록 삭제로 삭제되지 않습니다.
 
 ## 권한과 문의
 마이크, 동작, 건강 및 위치 접근은 기기의 권한 설정에서 관리할 수 있습니다. 개인정보 처리와 앱 사용에 관한 문의는 bLending.dev@gmail.com으로 보내 주세요. 이메일로 문의하면 답변을 위해 이메일 주소와 문의 내용을 처리합니다. 공개 게시판에는 건강 정보나 녹음 등 민감한 내용을 올리지 마세요.
@@ -36,13 +36,13 @@ Apple 지도와 건강 서비스의 처리에는 Apple의 방침이 적용됩니
 
 - Operator: Team bLending
 - Contact: bLending.dev@gmail.com
-- Effective date: December 30, 2026
+- Effective date: December 31, 2026
 
-- **Sleep measurement.** During a measurement you start, the app analyzes microphone sound and device movement on your device. Sleep records and statistics are stored on your device. The full night is not recorded. Results are estimates, not a diagnosis.
-- **Snore clips.** When snoring is detected, clips of about 20 seconds (up to 24 per night) may be saved on your device. They may include sounds of people nearby. You can turn this off in Settings. Clips are excluded from backups.
+- **Sleep measurement.** During a measurement you start, the app analyzes microphone sound and device movement on your device. Sleep records and statistics are stored on your device. The full night is not recorded. While the screen is locked, some sound is held temporarily in the device's memory, analyzed on the device after the measurement ends, and then erased. Results are estimates, not a diagnosis.
+- **Snore clips.** When snoring is detected, clips of about 20 seconds (up to 24 per night) may be saved on your device. Clips are kept until you delete them. If you turn on the option to keep only one week of clips in Settings, clips older than 7 days are deleted automatically when you open the app or finish a measurement. They may include sounds of people nearby. You can turn this off in Settings. Clips are excluded from backups.
 - **Snore features.** To tell your snoring from someone else's, numeric values describing the tone of the snoring and your answers are stored with your sleep records on your device. They cannot be turned back into sound, and they are stored even if clip saving is off.
 - **Apple Health (optional, read only).** With your permission, the app reads heart rate, sleeping wrist temperature, steps, walking/running distance, active energy, exercise time and flights climbed to show them with your sleep records. It does not write to Apple Health or store these values in its records.
 - **Location (optional).** If you turn on the place feature, your approximate location is sent to Apple's map service to find a city name. Only the city name is saved.
 - **No collection by the developer.** The developer operates no server and receives no sleep records, recordings or health data from the app. The app has no ads, analytics, tracking or third-party SDKs. Apple's policies apply to Apple Maps, Apple Health and iCloud. Depending on your settings, some app data such as sleep records may be included in device or iCloud backups.
-- **Deletion.** Records stay on your device until you delete them. Deleting a record also deletes its clips and snore features. Removing the app deletes its data from the device; backups are managed in your backup settings.
+- **Deletion.** Sleep records and snore clips stay on your device until you delete them. If you choose to keep only one week of clips, older clips are deleted automatically. Deleting a record also deletes its clips and snore features. Removing the app deletes its data from the device; backups are managed in your backup settings.
 - **Contact.** If you email us, we use your address and message to reply. Please do not post health data or recordings on public boards.
