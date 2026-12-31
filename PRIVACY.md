@@ -14,7 +14,7 @@
 
 사용자가 허용하면 Apple 건강에서 심박수, 수면 중 손목 온도, 걸음 수, 걷기·달리기 거리, 활동 에너지, 운동 시간 및 오른 층 수를 읽어 수면 기록과 함께 보여 줍니다. 앱은 건강 데이터를 읽기만 하며, 건강 앱에 기록하거나 앱의 수면 기록에 저장하지 않습니다. 권한은 기기의 건강 또는 설정 앱에서 관리할 수 있습니다.
 
-사용자가 장소 기능을 켜면 측정을 시작할 때 대략적인 위치를 Apple 지도 서비스에 보내 도시 이름을 찾습니다. 앱은 좌표를 저장하지 않고 도시 이름만 기록에 저장합니다. 위치 권한은 기기 설정에서 변경할 수 있습니다.
+앱을 처음 열 때 위치 권한을 묻습니다. 사용자가 허용하면 수면 측정을 시작할 때 대략적인 위치를 Apple 지도 서비스에 보내 도시 이름을 찾습니다. 앱은 좌표를 저장하지 않고 도시 이름만 기록에 저장합니다. 허용하지 않아도 다른 기능은 그대로 쓸 수 있습니다. 앱 설정에서 이 기능을 끌 수 있고, 위치 권한은 기기 설정에서 변경할 수 있습니다.
 
 ## 전송과 제3자 서비스
 개발자는 자체 서버를 운영하지 않으며, 앱은 수면 기록, 녹음, 건강 데이터를 개발자에게 전송하지 않습니다. 광고, 이용 분석, 사용자 추적 도구나 외부 SDK를 사용하지 않습니다.
@@ -42,7 +42,7 @@ Apple 지도와 건강 서비스의 처리에는 Apple의 방침이 적용됩니
 - **Snore clips.** When snoring is detected, clips of about 20 seconds (up to 24 per night) may be saved on your device. Clips are kept until you delete them. If you turn on the option to keep only one week of clips in Settings, clips older than 7 days are deleted automatically when you open the app or finish a measurement. They may include sounds of people nearby. You can turn this off in Settings. Clips are excluded from backups.
 - **Snore features.** To tell your snoring from someone else's, numeric values describing the tone of the snoring and your answers are stored with your sleep records on your device. They cannot be turned back into sound, and they are stored even if clip saving is off.
 - **Apple Health (optional, read only).** With your permission, the app reads heart rate, sleeping wrist temperature, steps, walking/running distance, active energy, exercise time and flights climbed to show them with your sleep records. It does not write to Apple Health or store these values in its records.
-- **Location (optional).** If you turn on the place feature, your approximate location is sent to Apple's map service to find a city name. Only the city name is saved.
+- **Location (optional).** The app asks for location access when you first open it. If you allow it, your approximate location is sent to Apple's map service when a measurement starts to find a city name. Only the city name is saved. The app works without it, and you can turn it off in Settings.
 - **No collection by the developer.** The developer operates no server and receives no sleep records, recordings or health data from the app. The app has no ads, analytics, tracking or third-party SDKs. Apple's policies apply to Apple Maps, Apple Health and iCloud. Depending on your settings, some app data such as sleep records may be included in device or iCloud backups.
 - **Deletion.** Sleep records and snore clips stay on your device until you delete them. If you choose to keep only one week of clips, older clips are deleted automatically. Deleting a record also deletes its clips and snore features. Removing the app deletes its data from the device; backups are managed in your backup settings.
 - **Contact.** If you email us, we use your address and message to reply. Please do not post health data or recordings on public boards.
